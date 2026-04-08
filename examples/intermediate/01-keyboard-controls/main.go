@@ -5,7 +5,7 @@ import (
 	"os"
 
 	tea "charm.land/bubbletea/v2"
-	"https://github.com/darkhz/treeview-bubbletea-v2"
+	"github.com/darkhz/treeview-bubbletea-v2"
 )
 
 func main() {

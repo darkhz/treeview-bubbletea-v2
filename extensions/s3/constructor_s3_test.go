@@ -5,8 +5,8 @@ import (
 	"strings"
 	"testing"
 
-	"https://github.com/darkhz/treeview-bubbletea-v2"
-	"https://github.com/darkhz/treeview-bubbletea-v2/extensions/s3/internal/s3"
+	"github.com/darkhz/treeview-bubbletea-v2"
+	"github.com/darkhz/treeview-bubbletea-v2/extensions/s3/internal/s3"
 )
 
 func TestNewTreeFromS3(t *testing.T) {

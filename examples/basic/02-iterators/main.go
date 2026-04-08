@@ -6,8 +6,8 @@ import (
 	"strings"
 	"time"
 
-	"https://github.com/darkhz/treeview-bubbletea-v2"
-	"https://github.com/darkhz/treeview-bubbletea-v2/examples/shared"
+	"github.com/darkhz/treeview-bubbletea-v2"
+	"github.com/darkhz/treeview-bubbletea-v2/examples/shared"
 )
 
 ////////////////////////////////////////////////////////////////////

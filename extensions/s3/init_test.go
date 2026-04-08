@@ -7,7 +7,7 @@ import (
 
 	"github.com/ysmood/gotrace"
 
-	"https://github.com/darkhz/treeview-bubbletea-v2/extensions/s3/internal/localstack"
+	"github.com/darkhz/treeview-bubbletea-v2/extensions/s3/internal/localstack"
 )
 
 const (

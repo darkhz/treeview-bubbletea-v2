@@ -7,8 +7,8 @@ import (
 	"sync"
 	"sync/atomic"
 
-	"https://github.com/darkhz/treeview-bubbletea-v2"
-	"https://github.com/darkhz/treeview-bubbletea-v2/extensions/s3/internal/s3"
+	"github.com/darkhz/treeview-bubbletea-v2"
+	"github.com/darkhz/treeview-bubbletea-v2/extensions/s3/internal/s3"
 )
 
 type safeThreadNode struct {

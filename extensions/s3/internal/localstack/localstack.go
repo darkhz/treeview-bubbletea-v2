@@ -9,8 +9,8 @@ import (
 	"strings"
 	"time"
 
-	"https://github.com/darkhz/treeview-bubbletea-v2/extensions/s3/internal/config"
-	"https://github.com/darkhz/treeview-bubbletea-v2/extensions/s3/internal/localstack/exec"
+	"github.com/darkhz/treeview-bubbletea-v2/extensions/s3/internal/config"
+	"github.com/darkhz/treeview-bubbletea-v2/extensions/s3/internal/localstack/exec"
 )
 
 const (
