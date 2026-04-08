@@ -7,7 +7,7 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/Digital-Shane/treeview/internal/utils"
+	"https://github.com/darkhz/treeview-bubbletea-v2/internal/utils"
 )
 
 // NewTree creates a new Tree from an existing slice of nodes.

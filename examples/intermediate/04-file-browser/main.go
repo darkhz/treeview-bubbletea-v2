@@ -12,7 +12,7 @@ import (
 
 	tea "charm.land/bubbletea/v2"
 	"charm.land/lipgloss/v2"
-	"github.com/Digital-Shane/treeview"
+	"https://github.com/darkhz/treeview-bubbletea-v2"
 )
 
 func main() {

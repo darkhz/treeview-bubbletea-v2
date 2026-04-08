@@ -4,7 +4,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/Digital-Shane/treeview/extensions/s3/internal/localstack"
+	"https://github.com/darkhz/treeview-bubbletea-v2/extensions/s3/internal/localstack"
 )
 
 const (

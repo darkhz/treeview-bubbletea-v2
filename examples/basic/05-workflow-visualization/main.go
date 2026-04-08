@@ -5,8 +5,8 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/Digital-Shane/treeview"
-	"github.com/Digital-Shane/treeview/examples/shared"
+	"https://github.com/darkhz/treeview-bubbletea-v2"
+	"https://github.com/darkhz/treeview-bubbletea-v2/examples/shared"
 	"charm.land/lipgloss/v2"
 )
 

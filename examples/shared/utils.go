@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/Digital-Shane/treeview"
+	"https://github.com/darkhz/treeview-bubbletea-v2"
 )
 
 var noDelay = flag.Bool("no-delay", false, "Disable delay between examples")

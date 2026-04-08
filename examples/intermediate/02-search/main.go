@@ -7,7 +7,7 @@ import (
 	"strings"
 
 	tea "charm.land/bubbletea/v2"
-	"github.com/Digital-Shane/treeview"
+	"https://github.com/darkhz/treeview-bubbletea-v2"
 )
 
 // Product represents a product with additional searchable data
